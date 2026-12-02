@@ -11,7 +11,7 @@ import Comentarios from './components/Comentarios'
 import Contato from './components/Contato'
 import useRota, { ROTAS } from './hooks/useRota'
 import { useIdioma } from './idioma/contexto'
-
+import MusicaControles from './musica/MusicaControles'
 const telas = {
   sobre: SobreMim,
   projetos: Projetos,
@@ -37,6 +37,7 @@ export default function App() {
       <Container size={1200} className="tema-barra">
         <AlternarIdioma />
         <AlternarTema />
+        <MusicaControles />
       </Container>
       {Tela ? <Tela onVoltar={voltar} /> : <MenuPrincipal onSelect={irPara} />}
     </>

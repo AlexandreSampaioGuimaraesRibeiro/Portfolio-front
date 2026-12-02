@@ -1,0 +1,14 @@
+.musica-controles {
+  position: fixed;
+  bottom: 12px;
+  right: 12px;
+  display: flex;
+  gap: 4px;
+  opacity: 0.45;
+  transition: opacity 0.2s;
+  z-index: 50;
+}
+.musica-controles:hover,
+.musica-controles:focus-within {
+  opacity: 1;
+}

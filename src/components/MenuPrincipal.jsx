@@ -6,6 +6,7 @@ import Velocimetro from './Velocimetro'
 import useAtalhosJogo from '../hooks/useAtalhosJogo'
 import { useTema } from '../tema/contexto'
 import { useIdioma } from '../idioma/contexto'
+import { MUSICAS } from '../config/musicas'
 
 // As fotos ficam em public/img/
 const imagemPerfil_claro = '/img/perfil-claro.png'
@@ -28,6 +29,7 @@ export default function MenuPrincipal({ onSelect }) {
   const itens = t('menu.itens')
   const cargo = t('menu.cargo')
   const proficao = t('menu.proficao')
+  const total = MUSICAS[tema]?.length ?? 0
 
   useAtalhosJogo({ onConfirmar: () => onSelect(IDS[ativo]) })
 
@@ -100,7 +102,10 @@ export default function MenuPrincipal({ onSelect }) {
         <Group gap="lg">
           <Group gap={6}><Kbd>↑</Kbd><Kbd>↓</Kbd><Text size="xs" c="dimmed">{t('menu.navegarSetas')}</Text></Group>
           <Group gap={6}><Kbd>Enter</Kbd><Kbd>x</Kbd><Text size="xs" c="dimmed">{t('menu.confirmar')}</Text></Group>
-          <Text size="xs" c="dimmed">{t('menu.ouMouse')}</Text>
+          <Group gap={6}>
+            <Kbd>{total > 1 ? `1–${total}` : '1'}</Kbd>
+            <Text size="xs" c="dimmed">{t('musica.atalho')}</Text>
+          </Group>
         </Group>
       </Group>
 

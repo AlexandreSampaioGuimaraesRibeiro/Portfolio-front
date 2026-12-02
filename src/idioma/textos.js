@@ -29,6 +29,13 @@ export const TEXTOS = {
     },
     tema: { grupo: 'Tema do site', noturno: 'Noturno', claro: 'Claro', galo: 'Galo' },
     idioma: { grupo: 'Idioma' },
+    musica: {
+      volume: 'Volume da música',
+      trocar: 'Trocar música',
+      faixa: 'Faixa',
+      dica: 'Clique em um número ou aperte a tecla com o mesmo número no teclado para trocar de música.',
+      atalho: 'trocar de música',
+    },
     menu: {
       cargo: 'Estudante de Engenharia de Software',
       proficao: 'Desenvolvedor Full Stack',
@@ -215,6 +222,13 @@ export const TEXTOS = {
     },
     tema: { grupo: 'Site theme', noturno: 'Dark', claro: 'Light', galo: 'Galo' },
     idioma: { grupo: 'Language' },
+    musica: {
+      volume: 'Music volume',
+      trocar: 'Change music',
+      faixa: 'Track',
+      dica: 'Click a number or press the matching number key on your keyboard to change the music.',
+      atalho: 'change the song',
+    },
     menu: {
       cargo: 'Software Engineering student',
       proficao: 'Full Stack Developer',
