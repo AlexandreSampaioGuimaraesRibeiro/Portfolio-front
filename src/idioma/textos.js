@@ -86,7 +86,8 @@ export const TEXTOS = {
         'App de autocontrole para apostas, com requisitos e fluxos modelados.',
         'Portfólio em tema de videogame, com menu navegável pelo teclado.',
         'Pokédex para consultar pokémons, com front-end em React e back-end em Spring Boot.',
-        'Sistema web de aluguel de carros, desenvolvido em laboratório de faculdade com Spring Boot e React.'
+        'Sistema web de aluguel de carros, desenvolvido em laboratório de faculdade com Spring Boot e React.',
+        'Sistema web de matrículas universitárias, desenvolvido em laboratório de faculdade com Spring Boot, React e MongoDB Atlas.',
       ],
     },
     habilidades: {
@@ -280,6 +281,7 @@ export const TEXTOS = {
         'Video game themed portfolio with a keyboard-navigable menu.',
         'Pokédex to look up Pokémon, with a React front end and a Spring Boot back end.',
         'Web car rental system, built in a university lab with Spring Boot and React.',
+        'University enrollment web system, built in a college lab with Spring Boot, React and MongoDB Atlas.',
       ],
     },
     habilidades: {

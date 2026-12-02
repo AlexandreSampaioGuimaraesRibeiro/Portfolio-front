@@ -90,6 +90,19 @@ const projetos = [
       '/img/Sistema_de_Aluguel_de_Carros/Print_04_Sistema_de_Aluguel_de_Carros.png',
       '/img/Sistema_de_Aluguel_de_Carros/Print_05_Sistema_de_Aluguel_de_Carros.png',],
   },
+  {
+    nome: 'Sistema de Matrículas',
+    tecnologias: ['React','Mantine','Vite','Spring Boot','MongoDB'],
+    wakatime:'Sistema_de_Matri-culas',
+    badge: 'https://wakatime.com/badge/user/acc8534a-d626-49d6-a547-13e31d679ecf/project/abc35694-95ef-4c19-a8d4-4d0be23ddca1.svg',
+    repo: 'https://github.com/AlexandreSampaioGuimaraesRibeiro/Sistema_de_Matri-culas.git',
+    prints: ['/img/Sistema_de_Matriculas/Print_01_Sistema_de_Matriculas.png',
+      '/img/Sistema_de_Matriculas/Print_02_Sistema_de_Matriculas.png',
+      '/img/Sistema_de_Matriculas/Print_03_Sistema_de_Matriculas.png',
+      '/img/Sistema_de_Matriculas/Print_04_Sistema_de_Matriculas.png',
+      '/img/Sistema_de_Matriculas/Print_05_Sistema_de_Matriculas.png',
+      '/img/Sistema_de_Matriculas/Print_06_Sistema_de_Matriculas.png',],
+  },
 ]
 
 // Tempo programado no projeto: horas manuais > WakaTime > badge > frase explicativa
