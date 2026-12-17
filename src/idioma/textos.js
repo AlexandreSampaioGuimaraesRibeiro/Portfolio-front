@@ -59,7 +59,7 @@ export const TEXTOS = {
       manchete: 'Aprendendo na prática, construindo de verdade.',
       resumoTitulo: 'Um breve resumo',
       resumo:
-        'Estudante de Engenharia de Software na PUC Minas (campus Lurdes), em Belo Horizonte. Desenvolvo projetos acadêmicos e pessoais com Java, React e PHP, e gosto de transformar uma ideia em algo que funciona de ponta a ponta.',
+        'Estudante de Engenharia de Software na PUC Minas (campus Lourdes), em Belo Horizonte. Desenvolvo projetos acadêmicos e pessoais com Java, React e PHP, e gosto de transformar uma ideia em algo que funciona de ponta a ponta.',
       curriculo: 'Abrir currículo completo',
       formacao: [
         { periodo: 'Em andamento', titulo: 'Engenharia de Software', detalhe: 'PUC Minas · Bacharelado' },
@@ -253,7 +253,7 @@ export const TEXTOS = {
       manchete: 'Learning by doing, building for real.',
       resumoTitulo: 'A short summary',
       resumo:
-        'Software Engineering student at PUC Minas (Lurdes campus) in Belo Horizonte. I develop academic and personal projects using Java, React, and PHP, and I enjoy transforming an idea into a fully functional, end-to-end solution.',
+        'Software Engineering student at PUC Minas (Lourdes campus) in Belo Horizonte. I develop academic and personal projects using Java, React, and PHP, and I enjoy transforming an idea into a fully functional, end-to-end solution.',
       curriculo: 'Open full résumé',
       formacao: [
         { periodo: 'In progress', titulo: 'Software Engineering', detalhe: "PUC Minas · Bachelor's degree" },
