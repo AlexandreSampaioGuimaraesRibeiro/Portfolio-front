@@ -3,7 +3,7 @@ import {
   SiJavascript, SiTypescript, SiReact, SiPhp, SiLaravel, SiHtml5, SiCss, SiPython,
   SiJson, SiMarkdown, SiC, SiCplusplus, SiGnubash,
 } from 'react-icons/si'
-import { IconCode, IconDatabase } from '@tabler/icons-react'
+import { IconCode, IconDatabase, IconSettings, IconCpu } from '@tabler/icons-react'
 
 // Ícone e cor de cada linguagem (a chave é o nome do WakaTime em minúsculas)
 const LINGUAGENS = {
@@ -24,6 +24,8 @@ const LINGUAGENS = {
   'c++': { Icone: SiCplusplus, cor: '#00599C' },
   bash: { Icone: SiGnubash, cor: '#4EAA25' },
   sql: { Icone: IconDatabase, cor: '#4DA3FF' },
+  'java properties': { Icone: IconSettings, cor: '#ED8B00' },
+  'rgbds assembly': { Icone: IconCpu, cor: '#9EA3AD' },
 }
 
 export const infoLinguagem = (nome) =>
